@@ -13,6 +13,8 @@ metadata:
 
 # AI Đấu Thầu
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này giúp nhà thầu đọc hiểu nhanh **Hồ sơ mời thầu qua mạng (E-HSMT)**, bóc tách chính xác các yêu cầu pháp lý, năng lực - kinh nghiệm, kỹ thuật, tài chính theo **Luật Đấu thầu số 22/2023/QH15** và **Nghị định 24/2024/NĐ-CP**, đồng thời lập checklist chuẩn bị **E-HSDT** trên `muasamcong.mpi.gov.vn` và cảnh báo sớm các lỗi dẫn đến bị loại trực tiếp.
 
 ## Khi nào kích hoạt (When to Use)
