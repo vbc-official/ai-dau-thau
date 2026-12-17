@@ -1,0 +1,18 @@
+{
+  "name": "ai-dau-thau",
+  "displayName": "AI Đấu Thầu (AI-32) — Đọc hồ sơ mời thầu và liệt kê giấy tờ cần có",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-dau-thau",
+  "homepage": "https://github.com/vbc-official/ai-dau-thau",
+  "description": "Đọc hồ sơ mời thầu và liệt kê giấy tờ cần có. Dành cho Nhà thầu.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Khi doanh nghiệp tải về tệp E-HSMT (PDF/Word/bảng dữ liệu) và cần tóm tắt nhanh các điều kiện tiên quyết, thời điểm đóng thầu, giá trị bảo đảm dự thầu",
+    "Khi cần bóc tách Bảng tiêu chuẩn đánh giá ở Chương III (Tính hợp lệ, Năng lực & Kinh nghiệm, Kỹ thuật, Tài chính/Giá) thành danh mục việc cần làm cho từng bộ phận",
+    "Khi cần lập Checklist hồ sơ dự thầu (E-HSDT) phân biệt rõ phần nhập trực tiếp trên webform của Hệ thống mạng đấu thầu quốc gia và phần tệp đính kèm"
+  ]
+}
