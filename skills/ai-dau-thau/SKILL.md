@@ -11,9 +11,9 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Đấu Thầu (AI-32)
+# AI Đấu Thầu
 
-Kỹ năng này giúp nhà thầu đọc hiểu nhanh **Hồ sơ mời thầu qua mạng (E-HSMT)**, bóc tách chính xác các yêu cầu pháp lý, năng lực – kinh nghiệm, kỹ thuật, tài chính theo **Luật Đấu thầu số 22/2023/QH15** và **Nghị định 24/2024/NĐ-CP**, đồng thời lập checklist chuẩn bị **E-HSDT** trên `muasamcong.mpi.gov.vn` và cảnh báo sớm các lỗi dẫn đến bị loại trực tiếp.
+Kỹ năng này giúp nhà thầu đọc hiểu nhanh **Hồ sơ mời thầu qua mạng (E-HSMT)**, bóc tách chính xác các yêu cầu pháp lý, năng lực - kinh nghiệm, kỹ thuật, tài chính theo **Luật Đấu thầu số 22/2023/QH15** và **Nghị định 24/2024/NĐ-CP**, đồng thời lập checklist chuẩn bị **E-HSDT** trên `muasamcong.mpi.gov.vn` và cảnh báo sớm các lỗi dẫn đến bị loại trực tiếp.
 
 ## Khi nào kích hoạt (When to Use)
 
@@ -28,9 +28,9 @@ Kỹ năng này giúp nhà thầu đọc hiểu nhanh **Hồ sơ mời thầu qu
 Thu thập 5 thông tin đầu vào; nếu thiếu dữ liệu, áp dụng **Smart Defaults** và đánh dấu rõ những mục cần nhà thầu đối chiếu lại với E-HSMT gốc:
 
 1. **Nội dung E-HSMT hoặc thông tin gói thầu** *(Bắt buộc)*: Văn bản trích từ Chương I (Chỉ dẫn nhà thầu), Chương II (Bảng dữ liệu đấu thầu - BDL), Chương III (Tiêu chuẩn đánh giá) và Chương V (Yêu cầu kỹ thuật).
-2. **Lĩnh vực gói thầu** *(Default: Tự suy luận từ E-HSMT — Hàng hóa / Xây lắp / Phi tư vấn / Tư vấn)*: Quyết định phương pháp đánh giá (giá thấp nhất, giá đánh giá, hay kỹ thuật kết hợp giá).
+2. **Lĩnh vực gói thầu** *(Default: Tự suy luận từ E-HSMT - Hàng hóa / Xây lắp / Phi tư vấn / Tư vấn)*: Quyết định phương pháp đánh giá (giá thấp nhất, giá đánh giá, hay kỹ thuật kết hợp giá).
 3. **Hình thức tham dự của nhà thầu** *(Default: Nhà thầu độc lập)*: Nếu là **Liên danh**, phải bổ sung thỏa thuận liên danh và phân chia tỷ lệ/trách nhiệm từng thành viên.
-4. **Quy mô doanh nghiệp** *(Default: Doanh nghiệp vừa và nhỏ — SMEs nếu gói thầu áp dụng ưu đãi theo Nghị định 24/2024/NĐ-CP)*: Kiểm tra điều kiện tham dự gói thầu chỉ dành cho doanh nghiệp cấp nhỏ/siêu nhỏ.
+4. **Quy mô doanh nghiệp** *(Default: Doanh nghiệp vừa và nhỏ - SMEs nếu gói thầu áp dụng ưu đãi theo Nghị định 24/2024/NĐ-CP)*: Kiểm tra điều kiện tham dự gói thầu chỉ dành cho doanh nghiệp cấp nhỏ/siêu nhỏ.
 5. **Mức độ chi tiết mong muốn** *(Default: Đầy đủ cả Bảng tóm tắt + Checklist E-HSDT + Cảnh báo lỗi loại trực tiếp)*.
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
@@ -72,14 +72,14 @@ Thu thập 5 thông tin đầu vào; nếu thiếu dữ liệu, áp dụng **Sma
 | **Tài khoản trên muasamcong.mpi.gov.vn** | Nhà thầu (và từng thành viên liên danh) phải có trạng thái hoạt động hợp lệ, không bị khóa/đình chỉ tại thời điểm đóng thầu. |
 | **Ưu đãi trong đấu thầu** | Kiểm tra tỷ lệ chi phí sản xuất trong nước (≥ 25% hoặc ≥ 50% với hàng hóa) và ưu đãi doanh nghiệp nhỏ/siêu nhỏ, lao động nữ/thương binh (≥ 25%). |
 | **Làm rõ E-HSDT** | Chỉ được làm rõ tài liệu chứng minh năng lực/kinh nghiệm hoặc nội dung chưa rõ; **không** được thay đổi bản chất giá dự thầu hoặc thay thế hàng hóa không đạt kỹ thuật sau khi mở thầu. |
-| **Chữ ký số & Thời hạn nộp** | Nộp trước thời điểm đóng thầu tối thiểu 4–6 giờ để tránh nghẽn mạng hoặc lỗi chứng thư số USB Token hết hạn. |
+| **Chữ ký số & Thời hạn nộp** | Nộp trước thời điểm đóng thầu tối thiểu 4-6 giờ để tránh nghẽn mạng hoặc lỗi chứng thư số USB Token hết hạn. |
 
 ## Cấu trúc đầu ra (Output Deliverable Blueprint)
 
 Trình bày rõ ràng theo 5 khối chuẩn để đội đấu thầu phân công ngay:
 
 1. **Bảng Tóm tắt Gói thầu & Các mốc Sống còn** (Mã TBMT, Đóng thầu, Hiệu lực E-HSDT, Bảo lãnh dự thầu).
-2. **Ma trận Tiêu chuẩn Đánh giá** (4 phần: Hợp lệ – Năng lực/Kinh nghiệm – Kỹ thuật – Tài chính).
+2. **Ma trận Tiêu chuẩn Đánh giá** (4 phần: Hợp lệ - Năng lực/Kinh nghiệm - Kỹ thuật - Tài chính).
 3. **Checklist Hồ sơ Dự thầu (E-HSDT)** phân loại theo Webform vs. Tài liệu đính kèm và Bộ phận phụ trách.
 4. **Cảnh báo Rủi ro & Lỗi Loại trực tiếp** cần kiểm tra chéo trước khi bấm nộp.
 5. **Câu hỏi cần làm rõ E-HSMT** (nếu phát hiện điều khoản mâu thuẫn hoặc hạn chế cạnh tranh cần gửi yêu cầu làm rõ trên Hệ thống).
@@ -95,7 +95,7 @@ Trước khi hoàn tất, đối chiếu mẫu chuẩn tại [references/templat
 - [ ] **Khớp số liệu bảo lãnh**: Kiểm tra công thức thời gian hiệu lực bảo đảm dự thầu ≥ hiệu lực E-HSDT + 30 ngày.
 - [ ] **Phân tách Webform & Đính kèm**: Chỉ rõ tài liệu nào khai trên hệ thống và tài liệu nào phải scan đính kèm để tránh nộp thiếu.
 - [ ] **Không bịa số liệu**: Mọi con số về doanh thu, giá trị hợp đồng tương tự, điểm kỹ thuật phải bám sát đoạn trích E-HSMT; mục nào thiếu thông tin phải ghi rõ `[Cần kiểm tra lại BDL/Chương III]`.
-- [ ] **Có cảnh báo loại trực tiếp**: Nêu ít nhất 3–5 điểm dễ rớt nhất phù hợp với đúng loại gói thầu (Hàng hóa / Xây lắp / Dịch vụ).
+- [ ] **Có cảnh báo loại trực tiếp**: Nêu ít nhất 3-5 điểm dễ rớt nhất phù hợp với đúng loại gói thầu (Hàng hóa / Xây lắp / Dịch vụ).
 - [ ] **Kiểm tra điều kiện Liên danh (nếu có)**: Nhắc rõ tỷ lệ đảm nhận công việc của từng thành viên, trách nhiệm liên đới và yêu cầu từng thành viên đều phải đáp ứng tư cách hợp lệ.
-- [ ] **Khớp mốc thời gian**: Đảm bảo lịch trình chuẩn bị (bảo lãnh ngân hàng, công chứng/ký số, nộp thử) kết thúc trước thời điểm đóng thầu ít nhất 4–6 giờ.
+- [ ] **Khớp mốc thời gian**: Đảm bảo lịch trình chuẩn bị (bảo lãnh ngân hàng, công chứng/ký số, nộp thử) kết thúc trước thời điểm đóng thầu ít nhất 4-6 giờ.
 - [ ] **Rà soát câu hỏi làm rõ**: Nếu phát hiện tiêu chí kỹ thuật chỉ định nhãn hiệu/xuất xứ bất hợp lý (trừ trường hợp đặc thù theo quy định), gợi ý sẵn câu hỏi đề nghị làm rõ E-HSMT.

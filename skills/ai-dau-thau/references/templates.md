@@ -1,4 +1,4 @@
-# Tài liệu mẫu: AI Đấu Thầu (AI-32)
+# Tài liệu mẫu: AI Đấu Thầu
 
 ## Mẫu 1: Bảng Tóm tắt E-HSMT & Mốc Sống còn (Luật Đấu thầu 22/2023/QH15)
 
@@ -32,8 +32,8 @@
 ```markdown
 Kính gửi: [Tên Bên mời thầu]
 Căn cứ E-HSMT gói thầu [Tên gói thầu], Mã TBMT [IB...], Công ty [Tên nhà thầu] kính đề nghị Bên mời thầu làm rõ một số nội dung sau trước thời điểm đóng thầu:
-1. Tại Chương III, Mục [X]: Yêu cầu [trích nguyên văn] — Kính đề nghị làm rõ [câu hỏi cụ thể].
-2. Tại Chương V, Thông số [Y]: Có sự khác biệt giữa [tài liệu A] và [tài liệu B] — Kính đề nghị xác nhận thông số áp dụng chính thức.
+1. Tại Chương III, Mục [X]: Yêu cầu [trích nguyên văn] - Kính đề nghị làm rõ [câu hỏi cụ thể].
+2. Tại Chương V, Thông số [Y]: Có sự khác biệt giữa [tài liệu A] và [tài liệu B] - Kính đề nghị xác nhận thông số áp dụng chính thức.
 Trân trọng cảm ơn!
 ```
 

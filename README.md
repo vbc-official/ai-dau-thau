@@ -1,6 +1,6 @@
-# AI Đấu Thầu (`AI-32`)
+# AI Đấu Thầu
 
-> **Đọc hồ sơ mời thầu và liệt kê giấy tờ cần có.** — Dành cho **Nhà thầu** | Phân nhóm: **Việt Nam** | Danh mục: `New Skills, Business, Documents, Made for Vietnam`
+> **Đọc hồ sơ mời thầu và liệt kê giấy tờ cần có.** - Dành cho **Nhà thầu** | Phân nhóm: **Việt Nam** | Danh mục: `New Skills, Business, Documents, Made for Vietnam`
 
 Đọc hồ sơ mời thầu và liệt kê giấy tờ cần có.
 
@@ -16,15 +16,16 @@
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Tính hợp lệ của E-HSDT**: Tư cách hợp lệ (đã đăng ký trên Hệ thống mạng đấu thầu quốc gia, hạch toán tài chính độc lập, không đang trong thời gian bị cấm/đình chỉ tham dự thầu), bảo đảm dự thầu hợp lệ, đơn dự thầu, thỏa thuận liên danh (nếu có).
-2. **Năng lực và Kinh nghiệm**:
-3. **Đánh giá về Kỹ thuật**: Chấm theo tiêu chí **Đạt / Không đạt** hoặc **Chấm điểm** (nêu rõ điểm tối thiểu để đạt kỹ thuật, đặc biệt các thông số kỹ thuật bắt buộc không được sai khác và yêu cầu về mẫu mã, xuất xứ, CO/CQ).
-4. **Đánh giá về Tài chính / Giá**: Giá dự thầu sau sửa lỗi, hiệu chỉnh sai lệch (nếu có), công thức quy đổi chi phí vòng đời (nếu dùng phương pháp giá đánh giá), ưu đãi hàng hóa sản xuất trong nước / nhà thầu sử dụng lao động nữ, thương binh hoặc SMEs theo Luật Đấu thầu 2023.
+1. Trích xuất Thông tin Cốt lõi từ Bảng dữ liệu đấu thầu (Chương II)
+2. Bóc tách 4 Nhóm Tiêu chuẩn Đánh giá (Chương III)
+3. Lập Checklist E-HSDT (Webform vs. Đính kèm)
+4. Rà soát Cảnh báo Lỗi Loại trực tiếp & Lộ trình Chuẩn bị
+5. Lưu ý Trọng tâm theo Luật Đấu thầu 2023 (22/2023/QH15) & NĐ 24/2024/NĐ-CP
 
 ## Tài liệu bên trong
 
-- [skills/ai-dau-thau/SKILL.md](./skills/ai-dau-thau/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-dau-thau/references/templates.md](./skills/ai-dau-thau/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-dau-thau/SKILL.md](./skills/ai-dau-thau/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-dau-thau/references/templates.md](./skills/ai-dau-thau/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +47,5 @@ Chép thư mục `skills/ai-dau-thau/` vào thư mục skills tương ứng (`~/
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
