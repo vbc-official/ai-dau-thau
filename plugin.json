@@ -1,6 +1,6 @@
 {
   "name": "ai-dau-thau",
-  "displayName": "AI Đấu Thầu - Analyze tender dossiers (E-HSMT) and document checklists | Đọc hồ sơ mời thầu và liệt kê giấy tờ cần có",
+  "displayName": "AI Đấu Thầu - Đọc hồ sơ mời thầu và liệt kê giấy tờ cần có",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-dau-thau",
   "homepage": "https://github.com/vbc-official",
-  "description": "Analyze tender dossiers (E-HSMT) and document checklists. Đọc hồ sơ mời thầu và liệt kê giấy tờ cần có. Target: Contractors / Nhà thầu.",
+  "description": "Đọc hồ sơ mời thầu và liệt kê giấy tờ cần có. Đối tượng: Nhà thầu.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi doanh nghiệp tải về tệp E-HSMT (PDF/Word/bảng dữ liệu) và cần tóm tắt nhanh các điều kiện tiên quyết, thời điểm đóng thầu, giá trị bảo đảm dự thầu",

@@ -1,16 +1,16 @@
 ---
 name: ai-dau-thau
 description: >-
-  Use when applying AI Đấu Thầu: Phân tích hồ sơ mời thầu (E-HSMT) theo Luật Đấu thầu 2023 (22/2023/QH15) và Nghị định 24/2024/NĐ-CP trên Hệ thống mạng đấu thầu quốc gia (muasamcong.mpi.gov.vn), trích xuất tiêu chuẩn đánh giá, checklist E-HSDT, bảo lãnh dự thầu và cảnh báo lỗi loại trực tiếp.
+  Kích hoạt khi: Phân tích hồ sơ mời thầu (E-HSMT) theo Luật Đấu thầu 2023 (22/2023/QH15) và Nghị định 24/2024/NĐ-CP trên Hệ thống mạng đấu thầu quốc gia (muasamcong.mpi.gov.vn), trích xuất tiêu chuẩn đánh giá, checklist E-HSDT, bảo lãnh dự thầu và cảnh báo lỗi loại trực tiếp.
 ---
 
 # AI Đấu Thầu
 
-> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+> **Quy tắc ngôn ngữ:** Trả lời bằng tiếng Việt chuẩn mực, rõ ràng và phù hợp bối cảnh Việt Nam.
 
 Kỹ năng này giúp nhà thầu đọc hiểu nhanh **Hồ sơ mời thầu qua mạng (E-HSMT)**, bóc tách chính xác các yêu cầu pháp lý, năng lực - kinh nghiệm, kỹ thuật, tài chính theo **Luật Đấu thầu số 22/2023/QH15** và **Nghị định 24/2024/NĐ-CP**, đồng thời lập checklist chuẩn bị **E-HSDT** trên `muasamcong.mpi.gov.vn` và cảnh báo sớm các lỗi dẫn đến bị loại trực tiếp.
 
-## Khi nào kích hoạt (When to Use)
+## Khi nào sử dụng
 
 - Khi doanh nghiệp tải về tệp E-HSMT (PDF/Word/bảng dữ liệu) và cần tóm tắt nhanh các điều kiện tiên quyết, thời điểm đóng thầu, giá trị bảo đảm dự thầu.
 - Khi cần bóc tách **Bảng tiêu chuẩn đánh giá** ở Chương III (Tính hợp lệ, Năng lực & Kinh nghiệm, Kỹ thuật, Tài chính/Giá) thành danh mục việc cần làm cho từng bộ phận.
@@ -18,7 +18,7 @@ Kỹ năng này giúp nhà thầu đọc hiểu nhanh **Hồ sơ mời thầu qu
 - Khi cần rà soát rủi ro, kiểm tra điều khoản dễ gây hiểu nhầm (hiệu lực E-HSDT, bảo lãnh dự thầu, hợp đồng tương tự, nhân sự chủ chốt, thiết bị thi công) để tránh lỗi loại trực tiếp.
 - Khi cần soạn văn bản đề nghị **làm rõ E-HSMT** gửi Bên mời thầu trước thời điểm đóng thầu khi phát hiện thông số kỹ thuật hoặc tiêu chí năng lực có dấu hiệu mâu thuẫn, hạn chế cạnh tranh.
 
-## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
+## Thông tin đầu vào & Mặc định thông minh
 
 Thu thập 5 thông tin đầu vào; nếu thiếu dữ liệu, áp dụng **Smart Defaults** và đánh dấu rõ những mục cần nhà thầu đối chiếu lại với E-HSMT gốc:
 
@@ -28,7 +28,7 @@ Thu thập 5 thông tin đầu vào; nếu thiếu dữ liệu, áp dụng **Sma
 4. **Quy mô doanh nghiệp** *(Default: Doanh nghiệp vừa và nhỏ - SMEs nếu gói thầu áp dụng ưu đãi theo Nghị định 24/2024/NĐ-CP)*: Kiểm tra điều kiện tham dự gói thầu chỉ dành cho doanh nghiệp cấp nhỏ/siêu nhỏ.
 5. **Mức độ chi tiết mong muốn** *(Default: Đầy đủ cả Bảng tóm tắt + Checklist E-HSDT + Cảnh báo lỗi loại trực tiếp)*.
 
-## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
+## Quy trình thực hiện chuẩn
 
 ### Bước 1: Trích xuất Thông tin Cốt lõi từ Bảng dữ liệu đấu thầu (Chương II)
 - Ghi nhận chính xác: Tên gói thầu, Mã TBMT, Bên mời thầu/Chủ đầu tư, Nguồn vốn, Hình thức/Phương thức lựa chọn nhà thầu (1 giai đoạn 1 túi hồ sơ hay 1 giai đoạn 2 túi hồ sơ).
@@ -69,7 +69,7 @@ Thu thập 5 thông tin đầu vào; nếu thiếu dữ liệu, áp dụng **Sma
 | **Làm rõ E-HSDT** | Chỉ được làm rõ tài liệu chứng minh năng lực/kinh nghiệm hoặc nội dung chưa rõ; **không** được thay đổi bản chất giá dự thầu hoặc thay thế hàng hóa không đạt kỹ thuật sau khi mở thầu. |
 | **Chữ ký số & Thời hạn nộp** | Nộp trước thời điểm đóng thầu tối thiểu 4-6 giờ để tránh nghẽn mạng hoặc lỗi chứng thư số USB Token hết hạn. |
 
-## Cấu trúc đầu ra (Output Deliverable Blueprint)
+## Cấu trúc đầu ra
 
 Trình bày rõ ràng theo 5 khối chuẩn để đội đấu thầu phân công ngay:
 
@@ -82,7 +82,7 @@ Trình bày rõ ràng theo 5 khối chuẩn để đội đấu thầu phân cô
 > **Lưu ý xuất bản:** Mọi yêu cầu thiếu dữ liệu từ E-HSMT phải được đánh dấu `[Cần đối chiếu BDL/Chương III]` để tránh suy đoán sai điều kiện tiên quyết.
 > Khi gói thầu có nhiều phần (lô), cần tách riêng Bảng tiêu chuẩn đánh giá và Bảo đảm dự thầu cho từng phần tương ứng.
 
-## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
+## Tiêu chuẩn chất lượng & Kiểm chứng
 
 Trước khi hoàn tất, đối chiếu mẫu chuẩn tại [references/templates.md](./references/templates.md) và kiểm tra:
 
