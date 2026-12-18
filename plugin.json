@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-dau-thau",
-  "homepage": "https://github.com/vbc-official/ai-dau-thau",
+  "homepage": "https://github.com/vbc-official",
   "description": "Analyze tender dossiers (E-HSMT) and document checklists. Đọc hồ sơ mời thầu và liệt kê giấy tờ cần có. Target: Contractors / Nhà thầu.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

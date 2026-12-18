@@ -1,14 +1,7 @@
 ---
 name: ai-dau-thau
-description: Phân tích hồ sơ mời thầu (E-HSMT) theo Luật Đấu thầu 2023 (22/2023/QH15) và Nghị định 24/2024/NĐ-CP trên Hệ thống mạng đấu thầu quốc gia (muasamcong.mpi.gov.vn), trích xuất tiêu chuẩn đánh giá, checklist E-HSDT, bảo lãnh dự thầu và cảnh báo lỗi loại trực tiếp.
-metadata:
-  code: AI-32
-  title: "AI Đấu Thầu"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Nhà thầu"
-  menu_categories: ["New Skills", "Business", "Documents", "Made for Vietnam"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Đấu Thầu: Phân tích hồ sơ mời thầu (E-HSMT) theo Luật Đấu thầu 2023 (22/2023/QH15) và Nghị định 24/2024/NĐ-CP trên Hệ thống mạng đấu thầu quốc gia (muasamcong.mpi.gov.vn), trích xuất tiêu chuẩn đánh giá, checklist E-HSDT, bảo lãnh dự thầu và cảnh báo lỗi loại trực tiếp.
 ---
 
 # AI Đấu Thầu
